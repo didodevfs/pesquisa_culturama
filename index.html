@@ -11,8 +11,8 @@
     </header>
     <section>
         <form action="" method="get"> <!-- action recebe uma url de destino dos dados -->
-            <fieldset>
-                <!-- DADOS PESSOAIS -->
+            <!-- <fieldset>
+                DADOS PESSOAIS
 
                 <legend>Dados Pessoais</legend>
                 <label for="userName">Nome</label>
@@ -29,12 +29,26 @@
                 <br>          
                 <label for="userPhoneNumber">Telefone</label>
                 <input type="tel" name="PhoneNumber" pattern="[0-9]{11}" placeholder="DDD + núm s/espaços ou hífen">
-                <!-- Esse pattern indica que só pode utilizar digitos de 0 a 9 e tem que ter 11 caracteres -->
+                Esse pattern indica que só pode utilizar digitos de 0 a 9 e tem que ter 11 caracteres 
                 <br>         
                 <label for="userImage">Upload de foto</label>
                 <input type="file" accept="image/*" name="userImage">
-            </fieldset>
+            </fieldset> -->
             
+            <fieldset>
+                <legend>Perfil</legend>
+
+                <p>Gênero:</p>
+                <input type="radio" name="userGender" value="Feminino">
+                <label for="userGender">Feminino</label>
+
+                <input type="radio" name="userGender" value="Masculino">
+                <label for="userGender">Masculino</label>
+
+                <input type="radio" name="userGender" value="notInformed">
+                <label for="userGender">Prefiro não informar    </label>
+            </fieldset>
+
             <br>
             <button type="submit">Enviar</button>
         </form>
