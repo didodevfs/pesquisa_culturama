@@ -11,7 +11,7 @@
     </header>
     <section>
         <form action="" method="get"> <!-- action recebe uma url de destino dos dados -->
-            <fieldset>
+            <!-- <fieldset>
 
                 <legend>Dados Pessoais</legend>
                 <label for="name">Nome</label>
@@ -98,7 +98,7 @@
                 <label for="city">Cidade:</label>
                 <input id="city" type="text" name="userCity" placeholder="Ex.: Natal">
                 <br>
-            </fieldset> 
+            </fieldset>  -->
 
             <fieldset>
                 <legend>Hábitos Pessoais</legend>
@@ -115,6 +115,14 @@
                 <input id="x" type="checkbox" name="social" value="x">
                 <label for="x">X</label>
                 <br>
+                <label for="musicStyle">Estilo Musical:</label>
+                <input list="musicStyleTypes" id="musicStyle" type="text" name="userMusicStyle">
+                <datalist id="musicStyleTypes">
+                    <option value="MPB">
+                    <option value="Samba">
+                    <option value="Rock">
+                    <option value="Pop">
+                </datalist>
             </fieldset>
 
             <br>
