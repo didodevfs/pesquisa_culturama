@@ -21,7 +21,7 @@ header{
 }
 
 img{
-    width: 100px;
+    width: 100px;   
 }
 
 h1{
@@ -45,4 +45,31 @@ legend{
     font-weight: bold;
     font-size: 18;
     padding: 0 5px;
+}
+
+label{
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+input, select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+textarea{
+    min-height: 100px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width: auto;
+}
+
+input[type="color"]{
+    width: 40px;
+    padding: 5px;
 }
