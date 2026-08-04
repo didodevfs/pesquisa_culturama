@@ -52,6 +52,10 @@ label{
     margin-bottom: 5px;
 }
 
+p{
+    margin-bottom: 15px;
+}
+
 input, select, textarea{
     width: 100%;
     padding: 10px;
@@ -72,4 +76,36 @@ input[type="checkbox"]{
 input[type="color"]{
     width: 40px;
     padding: 5px;
+}
+
+input:invalid,
+select:invalid,
+textarea:invalid {
+    border-color: red;
+}
+
+input:valid,
+select:valid,
+textarea:valid {
+    border-color: green;
+}
+
+button{
+    width: 100px;
+    height: 30px;
+    margin-right:10px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type=submit]:hover{
+    background-color: green;
+    color: #ffffff;
+}
+
+button[type=reset]:hover{
+    background-color: orangered;
+    color: #ffffff;
 }
